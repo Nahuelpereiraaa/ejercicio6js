@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Comprobación de rango</title>
+  <link rel="stylesheet" href="hojadeestilos.css">
+</head>
+<body>
+  <h1>Comprobador de número</h1>
+
+  <div class="contenedor">
+    <p id="resultado"></p>
+  <label for="opciones">Seleccione una opción:</label>
+    <select id="opciones">
+      <option value="">-- Elegir --</option>
+      <option value="100">100</option>
+      <option value="700">700</option>
+      <option value="50">50</option>
+      <option value="450">450</option>
+      <option value="801">801</option>
+    </select>
+
+     <button onclick="ejecutarOpcion()">Ejecutar</button>
+
+    <p id="mensaje">Esperando selección...</p>
+  </div>
+
+  <script src="ejercicio06.js"></script>
+</body>
+</html>
